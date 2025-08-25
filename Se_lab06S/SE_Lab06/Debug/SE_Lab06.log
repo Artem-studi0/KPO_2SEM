@@ -1,0 +1,3 @@
+﻿  Se_lab06.cpp
+D:\Programm files\КПО\Se_lab06S\SE_Lab06\Se_lab06.cpp(7,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  SE_Lab06.vcxproj -> D:\Programm files\КПО\Se_lab06S\Debug\SE_Lab06.exe

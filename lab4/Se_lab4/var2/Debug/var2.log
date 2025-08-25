@@ -1,0 +1,5 @@
+﻿  var2.cpp
+D:\Programm files\КПО\lab4\Se_lab4\var2\var2.cpp(31,76): warning C4305: инициализация: усечение из "double" в "salary"
+D:\Programm files\КПО\lab4\Se_lab4\var2\var2.cpp(32,74): warning C4305: инициализация: усечение из "double" в "salary"
+D:\Programm files\КПО\lab4\Se_lab4\var2\var2.cpp(33,76): warning C4305: инициализация: усечение из "double" в "salary"
+  var2.vcxproj -> D:\Programm files\КПО\lab4\Se_lab4\Debug\var2.exe

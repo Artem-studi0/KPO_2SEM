@@ -1,0 +1,6 @@
+﻿  zad1.cpp
+D:\Programm files\КПО\lab2\lab2\zad3\zad1.cpp(55,15): warning C4309: инициализация: усечение константного значения
+D:\Programm files\КПО\lab2\lab2\zad3\zad1.cpp(113,12): warning C4305: инициализация: усечение из "double" в "float"
+D:\Programm files\КПО\lab2\lab2\zad3\zad1.cpp(100,1): warning C4723: возможное деление на 0
+D:\Programm files\КПО\lab2\lab2\zad3\zad1.cpp(102,1): warning C4723: возможное деление на 0
+  zad3.vcxproj -> D:\Programm files\КПО\lab2\lab2\Debug\zad3.exe

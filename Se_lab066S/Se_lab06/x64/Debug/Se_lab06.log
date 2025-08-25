@@ -1,0 +1,8 @@
+﻿Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "struct Dictionary::Instance __cdecl Dictionary::Create(char const *,int)" (?Create@Dictionary@@YA?AUInstance@1@PEBDH@Z) в функции main.
+Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Dictionary::addEntry(struct Dictionary::Instance &,struct Dictionary::Entry)" (?addEntry@Dictionary@@YAXAEAUInstance@1@UEntry@1@@Z) в функции main.
+Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Dictionary::DelEntry(struct Dictionary::Instance &,int)" (?DelEntry@Dictionary@@YAXAEAUInstance@1@H@Z) в функции main.
+Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Dictionary::UpdEntry(struct Dictionary::Instance &,int,struct Dictionary::Entry)" (?UpdEntry@Dictionary@@YAXAEAUInstance@1@HUEntry@1@@Z) в функции main.
+Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "struct Dictionary::Entry __cdecl Dictionary::GetEntry(struct Dictionary::Instance &,int)" (?GetEntry@Dictionary@@YA?AUEntry@1@AEAUInstance@1@H@Z) в функции main.
+Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Dictionary::Print(struct Dictionary::Instance &)" (?Print@Dictionary@@YAXAEAUInstance@1@@Z) в функции main.
+Se_lab06.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Dictionary::Delete(struct Dictionary::Instance &)" (?Delete@Dictionary@@YAXAEAUInstance@1@@Z) в функции main.
+D:\Programm files\КПО\Se_lab066S\x64\Debug\Se_lab06.exe : fatal error LNK1120: неразрешенных внешних элементов: 7

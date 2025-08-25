@@ -1,0 +1,6 @@
+﻿  Dictionary.cpp
+  Se_lab5.cpp
+D:\Programm files\КПО\lab5\lab5\lab5\Se_lab5.cpp(7,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Создание кода...
+D:\Programm files\КПО\lab5\lab5\lab5\Dictionary.cpp(72,1): warning C4715: Dictionary::GetEntry: значение возвращается не при всех путях выполнения
+  lab5.vcxproj -> D:\Programm files\КПО\lab5\lab5\x64\Debug\lab5.exe

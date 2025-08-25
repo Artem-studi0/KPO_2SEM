@@ -1,0 +1,8 @@
+﻿  Se_Lab09.cpp
+D:\Programm files\КПО\lab9\varparm\varparm1\Se_Lab09.cpp(6,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\Programm files\КПО\lab9\varparm\varparm1\Se_Lab09.cpp(32,27): warning C4305: аргумент: усечение из "double" в "float"
+D:\Programm files\КПО\lab9\varparm\varparm1\Se_Lab09.cpp(33,27): warning C4305: аргумент: усечение из "double" в "float"
+D:\Programm files\КПО\lab9\varparm\varparm1\Se_Lab09.cpp(34,27): warning C4305: аргумент: усечение из "double" в "float"
+  varparm.cpp
+  Создание кода...
+  varparm1.vcxproj -> D:\Programm files\КПО\lab9\varparm\Debug\varparm1.exe

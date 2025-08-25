@@ -1,0 +1,4 @@
+﻿  Lab10.cpp
+D:\Programm files\КПО\lab10\lab10\lab10\Lab10.cpp(10,17): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+D:\Programm files\КПО\lab10\lab10\lab10\Lab10.cpp(13,17): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+  lab10.vcxproj -> D:\Programm files\КПО\lab10\lab10\x64\Debug\lab10.exe

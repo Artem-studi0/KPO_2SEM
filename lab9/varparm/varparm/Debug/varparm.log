@@ -1,0 +1,4 @@
+﻿  Varparm.cpp
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.cpp(31,26): warning C4305: аргумент: усечение из "double" в "float"
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.cpp(33,26): warning C4305: аргумент: усечение из "double" в "float"
+  varparm.vcxproj -> D:\Programm files\КПО\lab9\varparm\Debug\varparm.exe

@@ -1,0 +1,10 @@
+#include"D:\Programm files\ œŒ\Se_lab06S\Se_lab06L\dictionary.h"
+//#define TEST_CREATE_01
+//#define TEST_CREATE_02
+//#define TEST_ADDENTRY_03
+//#define TEST_ADDENTRY_04
+//#define TEST_GETENTRY_05
+//#define TEST_DELENTRY_06
+//#define TEST_UPDENTRY_07
+//#define TEST_UPDENTRY_08
+#define TEST_DICTIONARY

@@ -1,0 +1,11 @@
+﻿  Varparm.cpp
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.h(35,10): warning C4244: return: преобразование "double" в "int", возможна потеря данных
+  (компиляция исходного файла "Varparm.cpp")
+  
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.h(47,10): warning C4244: return: преобразование "double" в "int", возможна потеря данных
+  (компиляция исходного файла "Varparm.cpp")
+  
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.cpp(40,26): warning C4305: аргумент: усечение из "double" в "float"
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.cpp(41,26): warning C4305: аргумент: усечение из "double" в "float"
+D:\Programm files\КПО\lab9\varparm\varparm\Varparm.cpp(42,26): warning C4305: аргумент: усечение из "double" в "float"
+  varparm.vcxproj -> D:\Programm files\КПО\lab9\varparm\x64\Debug\varparm.exe

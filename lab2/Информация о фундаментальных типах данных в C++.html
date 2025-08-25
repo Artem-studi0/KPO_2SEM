@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Информация о фундаментальных типах данных в C++</title>
+</head>
+<body>
+  <h1>Информация о фундаментальных типах данных в C++</h1>
+  <ol>
+      <li><strong>Понятие «фундаментальные типы данных»:</strong> Это базовые типы, которые предоставляются языком программирования и не могут быть разбиты на более простые типы.</li>
+      <li><strong>Фундаментальные типы данных в C++:</strong>
+          <ul>
+              <li>bool</li>
+              <li>char</li>
+              <li>wchar_t</li>
+              <li>int</li>
+              <li>short</li>
+              <li>long</li>
+              <li>float</li>
+              <li>double</li>
+              <li>unsigned (различные варианты)</li>
+          </ul>
+      </li>
+      <li><strong>Встроенная функция для определения размера данных:</strong> оператор <code>sizeof</code>.</li>
+      <li><strong>Память для переменной типа bool:</strong> 1 байт.</li>
+      <li><strong>Значения в памяти переменных типа bool:</strong> true (1) и false (0).</li>
+      <li><strong>Память для переменной типа char:</strong> 1 байт.</li>
+      <li><strong>Память для переменной типа wchar_t:</strong> 2 или 4 байта (в зависимости от платформы).</li>
+      <li><strong>Память для переменных типа short, int, long:</strong>
+          <ul>
+              <li>short — 2 байта</li>
+              <li>int — 4 байта</li>
+              <li>long — 4 или 8 байт (в зависимости от системы)</li>
+          </ul>
+      </li>
+      <li><strong>Память для переменных типа unsigned short, unsigned int, unsigned long:</strong>
+          <ul>
+              <li>unsigned short — 2 байта</li>
+              <li>unsigned int — 4 байта</li>
+              <li>unsigned long — 4 или 8 байт (в зависимости от системы)</li>
+          </ul>
+      </li>
+      <li><strong>Память для переменных типа float, double:</strong>
+          <ul>
+              <li>float — 4 байта</li>
+              <li>double — 8 байт</li>
+          </ul>
+      </li>
+      <li><strong>Точное представление чисел в форме float и double:</strong> Не все числа могут быть точно представлены из-за ограничений двоичного формата.</li>
+      <li><strong>Значение 1.#INF и 1.#IND:</strong>
+          <ul>
+              <li>1.#INF — положительная бесконечность.</li>
+              <li>1.#IND — неопределенность (NaN).</li>
+          </ul>
+      </li>
+      <li><strong>Память для указателя:</strong> 4 байта на 32-битных системах и 8 байт на 64-битных системах.</li>
+      <li><strong>Назначение типа void:</strong> Обозначает отсутствие типа.</li>
+      <li><strong>Память для указателя на функцию:</strong> такая же, как и для обычного указателя.</li>
+      <li><strong>Память для ссылки:</strong> Обычно равна размеру указателя.</li>
+      <li><strong>Определение знака числа типов short, int и long:</strong> по старшему биту.</li>
+      <li><strong>Определение знака числа типов float и double:</strong> по старшему биту мантиссы.</li>
+      <li><strong>Порядок байт для представления целочисленных данных:</strong> обычно little-endian.</li>
+  </ol>
+</body>
+</html>

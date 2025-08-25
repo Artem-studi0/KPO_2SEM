@@ -1,0 +1,10 @@
+﻿  zad1.cpp
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(12,13): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(43,22): warning C4309: инициализация: усечение константного значения
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(68,18): warning C4305: инициализация: усечение из "__int64" в "long"
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(68,20): warning C4309: инициализация: усечение константного значения
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(69,18): warning C4305: инициализация: усечение из "unsigned __int64" в "long"
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(69,20): warning C4309: инициализация: усечение константного значения
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(72,30): warning C4309: инициализация: усечение константного значения
+D:\Programm files\КПО\lab2\lab2\lab2\zad1.cpp(83,15): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  lab2.vcxproj -> D:\Programm files\КПО\lab2\lab2\x64\Debug\lab2.exe
